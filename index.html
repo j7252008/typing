@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>打字练习</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>打字练习</h1>
+        
+        <div class="stats-bar">
+            <div class="stat-item">
+                <span class="stat-label">速度:</span>
+                <span class="stat-value" id="speed">0</span>
+                <span class="stat-unit">字/分钟</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">正确率:</span>
+                <span class="stat-value" id="accuracy">100</span>
+                <span class="stat-unit">%</span>
+            </div>
+        </div>
+
+        <div class="text-display">
+            <div class="text-container">
+                <div id="text-to-type"></div>
+            </div>
+        </div>
+
+        <div class="hint-box">
+            <div class="hint-label">当前按键:</div>
+            <div class="hint-content">
+                <span class="hint-char" id="hint-char"></span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="restart-btn">重新开始</button>
+            <button id="change-text-btn">更换文本</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
