@@ -9,7 +9,91 @@ const practiceTexts = [
     "Life is what happens when you're busy making other plans.",
     "The future belongs to those who believe in the beauty of their dreams.",
     "Success is not final, failure is not fatal: it is the courage to continue that counts.",
-    "It does not matter how slowly you go as long as you do not stop."
+    "It does not matter how slowly you go as long as you do not stop.",
+    "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+    "The way to get started is to quit talking and begin doing.",
+    "Your time is limited, so don't waste it living someone else's life.",
+    "If life were predictable it would cease to be life, and be without flavor.",
+    "Spread love everywhere you go. Let no one ever come to you without leaving happier.",
+    "When you reach the end of your rope, tie a knot in it and hang on.",
+    "Always remember that you are absolutely unique. Just like everyone else.",
+    "The best and most beautiful things in the world cannot be seen or even touched.",
+    "It is during our darkest moments that we must focus to see the light.",
+    "Believe you can and you're halfway there. You have brains in your head.",
+    "Do not go where the path may lead, go instead where there is no path and leave a trail.",
+    "You miss one hundred percent of the shots you don't take.",
+    "Whether you think you can or you think you can't, you're right.",
+    "I've learned that people will forget what you said, people will forget what you did.",
+    "The only thing we have to fear is fear itself.",
+    "Darkness cannot drive out darkness; only light can do that.",
+    "Injustice anywhere is a threat to justice everywhere.",
+    "Education is the most powerful weapon which you can use to change the world.",
+    "We must learn to live together as brothers or perish together as fools.",
+    "The time is always right to do what is right.",
+    "Change will not come if we wait for some other person or some other time.",
+    "No one can make you feel inferior without your consent.",
+    "You can never be overdressed or overeducated.",
+    "No one can make you feel inferior without your consent.",
+    "Life is what happens when you're busy making other plans.",
+    "The only way to do great work is to love what you do.",
+    "In the middle of difficulty lies opportunity.",
+    "The future belongs to those who believe in the beauty of their dreams.",
+    "The best and most beautiful things in the world cannot be seen or even touched.",
+    "It is during our darkest moments that we must focus to see the light.",
+    "Keep your face always toward the sunshine and shadows will fall behind you.",
+    "Once you choose hope, anything's possible. Hope is the only thing stronger than fear.",
+    "We become what we think about most of the time, and that's the strangest secret.",
+    "Happiness is not something ready made. It comes from your own actions.",
+    "The mind is everything. What you think you become.",
+    "Happiness depends upon ourselves. We create our own happiness.",
+    "We are what we repeatedly do. Excellence is not an act, but a habit.",
+    "The only true wisdom is in knowing you know nothing.",
+    "An unexamined life is not worth living. The unexamined life is not human.",
+    "I cannot teach anybody anything, I can only make them think.",
+    "The secret of getting ahead is getting started. The secret of getting started is breaking your complex.",
+    "Success is walking from failure to failure with no loss of enthusiasm.",
+    "Don't watch the clock; do what it does. Keep going. The clock never stops.",
+    "Success usually comes to those who are too busy to be looking for it.",
+    "Whatever you are, be a good one. Whatever you do, do it well.",
+    "The harder I work, the luckier I get. Luck is what happens when preparation meets opportunity.",
+    "I find that the harder I work, the more luck I seem to have.",
+    "Success is not the key to happiness. Happiness is the key to success.",
+    "If you love what you are doing, you will be successful. If you love your work.",
+    "The only limit to our realization of tomorrow will be our doubts of today.",
+    "The only thing standing between you and your goal is the story you keep telling yourself.",
+    "Don't be pushed around by the fears in your mind. Be led by the dreams in your heart.",
+    "What you get by achieving your goals is not as important as what you become.",
+    "The only person you are destined to become is the person you decide to be.",
+    "Everything you've ever wanted is on the other side of fear.",
+    "Your limitation—it's only your imagination. Push yourself, because no one else is going to do it for you.",
+    "Great things in business are never done by one person; they're done by a team of people.",
+    "It does not matter how slowly you go as long as you do not stop.",
+    "Life isn't about getting and having, it's about giving and being.",
+    "The most important thing is to enjoy your life—to be happy—it's all that matters.",
+    "Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal.",
+    "Now we are engaged in a great civil war, testing whether that nation, or any nation so conceived and so dedicated, can long endure.",
+    "We are met on a great battle-field of that war. We have come to dedicate a portion of that field, as a final resting place for those who here gave their lives.",
+    "But, in a larger sense, we can not dedicate—we can not consecrate—we can not hallow—this ground. The brave men, living and dead.",
+    "The world will little note, nor long remember what we say here, but it can never forget what they did here. It is for us the living, rather, to be dedicated here.",
+    "That we here highly resolve that these dead shall not have died in vain—that this nation, under God, shall have a new birth of freedom.",
+    "I have a dream that one day this nation will rise up and live out the true meaning of its creed: We hold these truths to be self-evident.",
+    "I have a dream that my four little children will one day live in a nation where they will not be judged by the color of their skin but by content of their character.",
+    "I have a dream today! I have a dream that one day every valley shall be exalted, every hill and mountain shall be made low.",
+    "We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights.",
+    "That among these are Life, Liberty and the pursuit of Happiness. That to secure these rights, Governments are instituted among Men, deriving their just powers.",
+    "We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for common defence, promote general Welfare.",
+    "Do ordain and establish this Constitution for the United States of America. All legislative Powers herein granted shall be vested in a Congress of the United States.",
+    "We choose to go to the moon in this decade and do the other things, not because they are easy, but because they are hard.",
+    "Because that goal will serve to organize and measure the best of our energies and skills, because that challenge is one that we are willing to accept.",
+    "One that we are unwilling to postpone, and one which we intend to win. Many years ago the great British explorer George Mallory.",
+    "When asked why he wanted to climb Mount Everest, because it is there. Space is there, and we're going to climb it.",
+    "We shall pay any price, bear any burden, meet any hardship, support any friend, oppose any foe to assure the survival and success of liberty.",
+    "Ask not what your country can do for you—ask what you can do for your country. My fellow citizens of the world: ask not what America will do for you.",
+    "Let us begin anew—remembering on both sides that civility is not a sign of weakness, and sincerity is always subject to proof.",
+    "Let us never negotiate out of fear. But let us never fear to negotiate. Let both sides explore what problems unite us instead of belaboring those problems which divide us.",
+    "And so, my fellow Americans: ask not what your country can do for you—ask what you can do for your country.",
+    "First they came for the Communists, and I did not speak out—because I was not a Communist. Then they came for the Trade Unionists, and I did not speak out.",
+    "Then they came for the Jews, and I did not speak out—because I was not a Jew. Then they came for me—and there was no one left to speak for me."
 ];
 
 // 按键名称映射
@@ -166,10 +250,12 @@ function initGame() {
     updateStats();
     renderText();
     updateInstructions();
-    
+
     // 每次输入后滚动到当前字符
-    setTimeout(scrollToCurrentChar, 100);
-    
+    requestAnimationFrame(() => {
+        scrollToCurrentChar();
+    });
+
     speedDisplay.textContent = '0';
     accuracyDisplay.textContent = '100';
 }
@@ -202,13 +288,28 @@ function renderText() {
 // 自动滚动到当前字符
 function scrollToCurrentChar() {
     const currentCharElement = textDisplay.querySelector('.char.current');
-    if (currentCharElement) {
-        currentCharElement.scrollIntoView({
-            behavior: 'smooth',
-            block: 'center',
-            inline: 'center'
-        });
-    }
+    if (!currentCharElement) return;
+
+    const textDisplayContainer = document.querySelector('.text-display');
+    if (!textDisplayContainer) return;
+
+    const charRect = currentCharElement.getBoundingClientRect();
+    const containerRect = textDisplayContainer.getBoundingClientRect();
+    const containerHeight = textDisplayContainer.offsetHeight;
+
+    // 计算当前字符相对于容器顶部的位置（包括滚动偏移）
+    const charTopInContainer = charRect.top - containerRect.top + textDisplayContainer.scrollTop;
+    const charHeight = charRect.height;
+
+    // 计算目标滚动位置：使当前字符所在行始终在视口中间
+    // 留出上方和下方各约 40% 的空间显示前一行和后一行
+    const scrollTarget = charTopInContainer - (containerHeight * 0.5) + (charHeight / 2);
+
+    // 执行滚动
+    textDisplayContainer.scrollTo({
+        top: scrollTarget,
+        behavior: 'smooth'
+    });
 }
 
 // 更新统计信息
@@ -262,10 +363,12 @@ function handleKeyPress(event) {
     updateStats();
     renderText();
     updateInstructions();
-    
+
     // 每次输入后滚动到当前字符
-    setTimeout(scrollToCurrentChar, 100);
-    
+    requestAnimationFrame(() => {
+        scrollToCurrentChar();
+    });
+
     // 检查是否完成
     if (currentIndex >= currentText.length) {
         completeGame();
