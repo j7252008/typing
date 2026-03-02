@@ -20,6 +20,36 @@ const keyDisplayNames = {
     'z': 'Z', 'x': 'X', 'c': 'C', 'v': 'V', 'b': 'B', 'n': 'N', 'm': 'M'
 };
 
+// 键位与手指的映射
+const fingerMapping = {
+    // 左手小指
+    '1': '左手pinky', '!': '左手pinky', 'q': '左手pinky', 'a': '左手pinky', 'z': '左手pinky',
+    // 左手无名指
+    '2': '左手ring', '@': '左手ring', 'w': '左手ring', 's': '左手ring', 'x': '左手ring',
+    // 左手中指
+    '3': '左手middle', '#': '左手middle', 'e': '左手middle', 'd': '左手middle', 'c': '左手middle',
+    // 左手食指
+    '4': '左手index', '$': '左手index', '5': '左手index', '%': '左手index',
+    'r': '左手index', 'f': '左手index', 'v': '左手index', 't': '左手index', 'g': '左手index', 'b': '左手index',
+    // 左手大拇指 (特殊键)
+    ' ': '左手thumb',
+    // 右手食指
+    '6': '右手index', '^': '右手index', '7': '右手index', '&': '右手index',
+    'y': '右手index', 'h': '右手index', 'n': '右手index', 'u': '右手index', 'j': '右手index', 'm': '右手index',
+    // 右手中指
+    '8': '右手middle', '*': '右手middle', 'i': '右手middle', 'k': '右手middle', ',': '右手middle',
+    // 右手无名指
+    '9': '右手ring', '(': '右手ring', 'o': '右手ring', 'l': '右手ring', '.': '右手ring',
+    // 右手小指
+    '0': '右手pinky', ')': '右手pinky', 'p': '右手pinky', ';': '右手pinky', '/': '右手pinky',
+    '-': '右手pinky', '=': '右手pinky', '[': '右手pinky', ']': '右手pinky', '\\': '右手pinky',
+    "'": '右手pinky',
+    // Shift键 - 通常用小指按下，根据字母选择左右小指
+    'Shift': '右手pinky'
+};
+
+
+
 // 游戏状态
 let currentText = '';
 let currentIndex = 0;
@@ -41,6 +71,8 @@ const changeTextBtn = document.getElementById('change-text-btn');
 function updateInstructions() {
     if (currentIndex >= currentText.length) {
         hintChar.textContent = '';
+        // 移除所有手指高亮
+        document.querySelectorAll('.finger-svg').forEach(f => f.classList.remove('active'));
         return;
     }
 
@@ -55,6 +87,42 @@ function updateInstructions() {
         hintChar.textContent = 'Shift + ' + currentChar;
     } else {
         hintChar.textContent = currentChar;
+    }
+
+    // 高亮对应的手指
+    highlightFinger(keyToPress, isUpperCase);
+}
+
+// 高亮对应的手指
+function highlightFinger(key, needShift = false) {
+    // 移除所有手指高亮
+    document.querySelectorAll('.finger-svg').forEach(f => {
+        f.classList.remove('active');
+        f.classList.remove('active-shift');
+    });
+
+    // 如果需要按Shift，高亮右小指（使用不同的颜色）
+    if (needShift) {
+        const shiftFingerElement = document.getElementById('right-pinky');
+        if (shiftFingerElement) {
+            shiftFingerElement.classList.add('active-shift');
+        }
+    }
+
+    // 获取应该使用的手指
+    const finger = fingerMapping[key];
+    if (finger) {
+        // finger格式是 '左手pinky' 或 '右手index'
+        // 提取手和手指类型
+        const hand = finger.substring(0, 2); // '左手' 或 '右手'
+        const fingerType = finger.substring(2); // 'pinky', 'index' 等
+        const handPrefix = hand === '左手' ? 'left' : 'right';
+        const fingerElementId = `${handPrefix}-${fingerType}`;
+
+        const fingerElement = document.getElementById(fingerElementId);
+        if (fingerElement) {
+            fingerElement.classList.add('active');
+        }
     }
 }
 
@@ -237,10 +305,10 @@ changeTextBtn.addEventListener('click', () => {
 });
 
 // 初始化
-initGame();
-
-// 初始时更新提示
-updateInstructions();
+window.addEventListener('DOMContentLoaded', () => {
+    initGame();
+    updateInstructions();
+});
 
 // 保持焦点在按钮上，避免自动触发打字
 restartBtn.focus();

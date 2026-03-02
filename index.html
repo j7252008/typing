@@ -36,6 +36,47 @@
             </div>
         </div>
 
+        <div class="hands-display">
+            <div class="hand-wrapper left-hand-wrapper">
+                <svg viewBox="0 0 200 180" width="200" height="180">
+                    <!-- 左手 -->
+                    <g class="hand-group">
+                        <!-- 手掌 -->
+                        <ellipse cx="100" cy="150" rx="45" ry="30" fill="#3498db" opacity="0.9"/>
+                        <!-- 小指 (最左侧，向上，缩短1/4) -->
+                        <path class="finger-svg pinky" id="left-pinky" d="M 55 135 L 55 65 L 65 65 L 65 135 Z" fill="#3498db"/>
+                        <!-- 无名指 (向上) -->
+                        <path class="finger-svg ring" id="left-ring" d="M 75 135 L 75 35 L 85 35 L 85 135 Z" fill="#3498db"/>
+                        <!-- 中指 (向上，最长) -->
+                        <path class="finger-svg middle" id="left-middle" d="M 95 135 L 95 25 L 105 25 L 105 135 Z" fill="#3498db"/>
+                        <!-- 食指 (向上) -->
+                        <path class="finger-svg index" id="left-index" d="M 115 135 L 115 45 L 125 45 L 125 135 Z" fill="#3498db"/>
+                        <!-- 拇指 (从右侧伸出，向上) -->
+                        <path class="finger-svg thumb" id="left-thumb" d="M 145 140 L 165 110 L 145 90 L 135 95 L 145 120 Z" fill="#3498db"/>
+                    </g>
+                </svg>
+            </div>
+            <div class="hand-wrapper right-hand-wrapper">
+                <svg viewBox="0 0 200 180" width="200" height="180">
+                    <!-- 右手 -->
+                    <g class="hand-group">
+                        <!-- 手掌 -->
+                        <ellipse cx="100" cy="150" rx="45" ry="30" fill="#3498db" opacity="0.9"/>
+                        <!-- 拇指 (从左侧伸出，向上) -->
+                        <path class="finger-svg thumb" id="right-thumb" d="M 55 140 L 35 110 L 55 90 L 65 95 L 55 120 Z" fill="#3498db"/>
+                        <!-- 食指 (向上) -->
+                        <path class="finger-svg index" id="right-index" d="M 85 135 L 85 45 L 95 45 L 95 135 Z" fill="#3498db"/>
+                        <!-- 中指 (向上，最长) -->
+                        <path class="finger-svg middle" id="right-middle" d="M 105 135 L 105 25 L 115 25 L 115 135 Z" fill="#3498db"/>
+                        <!-- 无名指 (向上) -->
+                        <path class="finger-svg ring" id="right-ring" d="M 125 135 L 125 35 L 135 35 L 135 135 Z" fill="#3498db"/>
+                        <!-- 小指 (最右侧，向上，缩短1/4) -->
+                        <path class="finger-svg pinky" id="right-pinky" d="M 145 135 L 145 65 L 155 65 L 155 135 Z" fill="#3498db"/>
+                    </g>
+                </svg>
+            </div>
+        </div>
+
         <div class="controls">
             <button id="restart-btn">重新开始</button>
             <button id="change-text-btn">更换文本</button>
