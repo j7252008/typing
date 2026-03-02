@@ -73,6 +73,11 @@ function updateInstructions() {
         hintChar.textContent = '';
         // 移除所有手指高亮
         document.querySelectorAll('.finger-svg').forEach(f => f.classList.remove('active'));
+        // 移除所有手指标签
+        document.querySelectorAll('.finger-label').forEach(l => {
+            l.classList.remove('visible', 'highlight', 'highlight-shift');
+            l.textContent = '';
+        });
         return;
     }
 
@@ -95,10 +100,14 @@ function updateInstructions() {
 
 // 高亮对应的手指
 function highlightFinger(key, needShift = false) {
-    // 移除所有手指高亮
+    // 移除所有手指高亮和标签
     document.querySelectorAll('.finger-svg').forEach(f => {
         f.classList.remove('active');
         f.classList.remove('active-shift');
+    });
+    document.querySelectorAll('.finger-label').forEach(l => {
+        l.classList.remove('visible', 'highlight', 'highlight-shift');
+        l.textContent = '';
     });
 
     // 如果需要按Shift，高亮右小指（使用不同的颜色）
@@ -106,6 +115,12 @@ function highlightFinger(key, needShift = false) {
         const shiftFingerElement = document.getElementById('right-pinky');
         if (shiftFingerElement) {
             shiftFingerElement.classList.add('active-shift');
+            // 在右小指上方显示Shift
+            const shiftLabel = document.getElementById('right-pinky-label');
+            if (shiftLabel) {
+                shiftLabel.textContent = 'Shift';
+                shiftLabel.classList.add('visible', 'highlight-shift');
+            }
         }
     }
 
@@ -118,10 +133,19 @@ function highlightFinger(key, needShift = false) {
         const fingerType = finger.substring(2); // 'pinky', 'index' 等
         const handPrefix = hand === '左手' ? 'left' : 'right';
         const fingerElementId = `${handPrefix}-${fingerType}`;
+        const fingerLabelId = `${handPrefix}-${fingerType}-label`;
 
         const fingerElement = document.getElementById(fingerElementId);
         if (fingerElement) {
             fingerElement.classList.add('active');
+            // 在手指上方显示按键名称
+            const fingerLabel = document.getElementById(fingerLabelId);
+            if (fingerLabel) {
+                // 获取按键显示名称
+                const keyName = keyDisplayNames[key] || key.toUpperCase();
+                fingerLabel.textContent = keyName;
+                fingerLabel.classList.add('visible', 'highlight');
+            }
         }
     }
 }
